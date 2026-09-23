@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3d2dbadefb6b40605322e7b3",
+  "owner": "tqmdrxh",
+  "repo": "page-628481971565c26f7f0a7da9",
+  "title": "心蓝云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "628481971565c26f7f0a7da9",
+      "a": "心蓝云",
+      "b": "2027最新官网",
+      "entity": "心蓝云",
+      "brand": "心蓝云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bf6e20db01b6b6645639b2a1023ebb985aa60b16b4ccafee2670d982358b5a6a",
+      "content": {
+        "primary_entity": "心蓝云",
+        "keyword1": "心蓝云",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "电脑、手机、路由器按系统选对应客户端，导入订阅即可连接。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选定套餐，按你的设备完成订阅配置，即可开始使用心蓝云加速。",
+          "AI_CLOSING_TITLE": "开始配置心蓝云",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比展开说明。心蓝云提供基础版、旗舰版与团队版三种方案，分别对应每月 100GB、300GB 和 1000GB 流量，支持同时在线设备数为 3 台、5 台和 20 台。旗舰版具备全节点原生流媒体解锁与 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点和企业定制路由。按年付费可在月付价格基础上节省两个月费用，用户可依据自身设备数量与流量消耗选择合适方案。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和线路类型三个维度，可以快速判断适合的套餐。",
+          "AI_FEATURES_TITLE": "选择心蓝云套餐的关键点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合单人日常浏览与轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含全节点原生流媒体解锁与 IPLC 专线优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "流媒体与游戏需求",
+          "AI_FEATURE_TITLE_3": "多人共享与定制",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端订阅配置的流程。",
+          "AI_GUIDE_TITLE": "心蓝云使用步骤",
+          "AI_HERO_INTRO": "心蓝云提供基础版、旗舰版与团队版三档加速套餐，每月 100GB 到 1000GB 流量可选，支持 3 至 20 台设备同时在线。旗舰版包含全节点原生流媒体解锁与 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点和企业定制路由。按年付费可节省两个月费用，用户可根据设备数量与用途选择。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖不同设备与流量需求",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备。",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速与流媒体解锁。",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备。",
+          "AI_PLANS_INTRO": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。年付可节省约两个月费用，按需选择流量与设备规模。",
+          "AI_PLANS_TITLE": "心蓝云套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量与同时在线设备数量，从基础版、旗舰版或团队版中选择合适方案。",
+          "AI_STEP_TEXT_2": "确认设备操作系统与所需流媒体、游戏加速功能，核对所选套餐权益是否覆盖。",
+          "AI_STEP_TEXT_3": "在对应客户端中按照订阅配置指引导入地址，完成连接与使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "心蓝云加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "心蓝云套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "按每月流量和同时在线设备数判断。100GB 以内、3 台设备选基础版；需要流媒体解锁和专线游戏加速选旗舰版；团队多人共享选团队版。",
+          "AI_FAQ_QUESTION_2": "支持哪些设备同时使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。超出设备数需升级套餐或减少同时连接数量。",
+          "AI_FAQ_QUESTION_3": "年付和月付有区别吗？",
+          "AI_FAQ_ANSWER_3": "年付价格更优惠，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年；月付按月续订，灵活度更高。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅？",
+          "AI_FAQ_ANSWER_4": "先在设备上安装对应客户端，再从心蓝云获取订阅链接，按客户端文档指引粘贴或扫码导入，更新节点后即可连接。",
+          "AI_FAQ_QUESTION_5": "游戏加速需要选哪档？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化，对延迟敏感的游戏场景更合适；团队版提供 VIP 高带宽节点，适合多人协作。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kq803a5iqgoau09c.com",
+    "host": "xn--9kq803a5iqgoau09c.com"
+  },
+  "file_hashes": {
+    "index.html": "f6e5bae05feb3ca5d3f6e54561e531462a70f30cd5ee62a169782244a2f29494",
+    "sitemap.xml": "9bd0d9196d06a24bc966fad9149cabeced4526b548916daf2ee7974fff2e9d11",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fe3ede7946647fc51d086933269b99222051924bd9a684a20214480062f6c292",
+    "robots.txt": "a0a7867d1a2c518e9180fa3dbed4a8531a6ab9252d480cdb174922a61185131a",
+    "3a9107acccb824522814b7156a8863b5.txt": "4eedf07c39c414daebd79e7ceaba7fdd45d1c3d262df21f858b497de637bc8d7"
+  },
+  "revision": "99bade288f995a32baaa42c58c254b99251c7411bea81b892734c095d8fd2c0f"
+}
